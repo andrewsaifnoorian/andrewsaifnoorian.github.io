@@ -15,7 +15,8 @@ secrets in the bundle. The hardening below is what is possible on GitHub Pages.
 - **External links** always use `rel="noopener noreferrer"` (enforced by a test).
 - **Email address** is assembled on click rather than shipped as a plain
   `mailto:` in the HTML, to cut down on scraping.
-- **CI** (`.github/workflows/deploy.yml`): `npm audit`, typecheck, lint, tests
+- **CI** (`.github/workflows/deploy.yml`): `npm audit` (runtime and build
+  dependencies), typecheck, lint, tests
   and build must pass before anything deploys. Actions are pinned to commit
   SHAs, tokens are least-privilege, and checkout does not persist credentials.
 - **CodeQL** (security-extended) on every push and weekly; **Dependency Review**
