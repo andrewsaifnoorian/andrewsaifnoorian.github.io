@@ -7,9 +7,10 @@ Artificial Intelligence (Johns Hopkins), and Doctor of Engineering researcher.
 
 ## Stack
 
-React 19, TypeScript, Vite 8, React Router 8. Plain CSS with design tokens (no
-CSS framework), self-hosted Geist and Geist Mono, `react-icons`. No animation
-library: motion is CSS plus one small canvas.
+React 19, TypeScript 7 (type checking; ESLint still uses TypeScript 6), Vite 8,
+React Router 8. Plain CSS with design tokens (no CSS framework), self-hosted
+Geist and Geist Mono, `react-icons`. No animation library: motion is CSS plus
+one small canvas.
 
 ## Features
 

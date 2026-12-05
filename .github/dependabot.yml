@@ -6,6 +6,12 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    ignore:
+      # Type checking runs on TypeScript 7 (the `typescript7` alias). The plain
+      # `typescript` package stays on 6.0 only because typescript-eslint needs
+      # its JavaScript API, which TypeScript 7 does not have yet.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
     groups:
       production:
         dependency-type: production
