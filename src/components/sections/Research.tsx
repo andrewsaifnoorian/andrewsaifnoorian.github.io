@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { FiChevronDown } from "react-icons/fi";
+import RecommendationTrace from "./RecommendationTrace";
 import SectionHead from "./SectionHead";
 import { aims, research } from "../../data/research";
 import "./research.css";
@@ -48,6 +49,7 @@ const Research = () => {
             {expanded ? "Show less" : "Read the full research statement"}
             <FiChevronDown className={expanded ? "is-flipped" : undefined} aria-hidden="true" />
           </button>
+          <RecommendationTrace />
         </div>
 
         <ol className="research__aims">
